@@ -9,10 +9,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ApplicationDefinition Include="App.xaml" />
-  </ItemGroup>
-
-  <ItemGroup>
     <ProjectReference Include="..\RegexSearch.Core\RegexSearch.Core.csproj" />
   </ItemGroup>
 </Project>
