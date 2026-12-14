@@ -1,0 +1,11 @@
+C:\Users\ArM1\Downloads\reGXXmitin\RegexSearch.Core\bin\Debug\net8.0\RegexSearch.Core.deps.json
+C:\Users\ArM1\Downloads\reGXXmitin\RegexSearch.Core\bin\Debug\net8.0\RegexSearch.Core.dll
+C:\Users\ArM1\Downloads\reGXXmitin\RegexSearch.Core\bin\Debug\net8.0\RegexSearch.Core.pdb
+C:\Users\ArM1\Downloads\reGXXmitin\RegexSearch.Core\obj\Debug\net8.0\RegexSearch.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ArM1\Downloads\reGXXmitin\RegexSearch.Core\obj\Debug\net8.0\RegexSearch.Core.AssemblyInfoInputs.cache
+C:\Users\ArM1\Downloads\reGXXmitin\RegexSearch.Core\obj\Debug\net8.0\RegexSearch.Core.AssemblyInfo.cs
+C:\Users\ArM1\Downloads\reGXXmitin\RegexSearch.Core\obj\Debug\net8.0\RegexSearch.Core.csproj.CoreCompileInputs.cache
+C:\Users\ArM1\Downloads\reGXXmitin\RegexSearch.Core\obj\Debug\net8.0\RegexSearch.Core.dll
+C:\Users\ArM1\Downloads\reGXXmitin\RegexSearch.Core\obj\Debug\net8.0\refint\RegexSearch.Core.dll
+C:\Users\ArM1\Downloads\reGXXmitin\RegexSearch.Core\obj\Debug\net8.0\RegexSearch.Core.pdb
+C:\Users\ArM1\Downloads\reGXXmitin\RegexSearch.Core\obj\Debug\net8.0\ref\RegexSearch.Core.dll
