@@ -1,7 +1,18 @@
+
 <Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup><OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWPF>true</UseWPF><EnableWindowsTargeting>true</EnableWindowsTargeting><Nullable>enable</Nullable></PropertyGroup>
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
   <ItemGroup>
-    <Page Include="App.xaml" />
+    <ApplicationDefinition Include="App.xaml" />
   </ItemGroup>
-  <ItemGroup><ProjectReference Include="..\RegexSearch.Core\RegexSearch.Core.csproj" /></ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\RegexSearch.Core\RegexSearch.Core.csproj" />
+  </ItemGroup>
 </Project>
